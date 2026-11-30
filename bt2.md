@@ -47,6 +47,6 @@
 | **Phí vận chuyển** | `19.000đ` | **H3** (`20px`) | Plus Jakarta Sans Medium | $20 \times 1.3 = \mathbf{26\text{px}}$ |
 | **Mã đơn hàng** | `DH-801921` | **Body** (`16px`) | `JetBrains Mono` Medium | $16 \times 1.5 = \mathbf{24\text{px}}$ |
 
-### Mình đã áp dụng ở đâu:
-* Mình áp dụng hệ thống 5 tầng chữ cho màn hình **Chi tiết đơn hàng** của ứng dụng mua sắm trực tuyến, tách biệt rõ ràng tổng tiền cuối cùng với các dòng chi phí và mã đơn.
+### Áp dụng:
+* Hệ thống 5 tầng chữ cho màn hình **Chi tiết đơn hàng** của ứng dụng mua sắm trực tuyến, tách biệt rõ ràng tổng tiền cuối cùng với các dòng chi phí và mã đơn.
 * Nhờ sử dụng **JetBrains Mono** cho mã đơn hàng và quy ước rõ `line-height` cho từng cấp chữ, người mua có thể kiểm tra nhanh số tiền thanh toán và mã đối chiếu mà không bị rối mắt.
